@@ -200,9 +200,9 @@ if st.button("🎯 Generate Summary", type="primary", use_container_width=True):
 st.markdown("---")
 st.markdown(
     """
-    <div style='text-align: center; color: gray;'>
-        Built with Streamlit & Groq | Made for students 🎓
-    </div>
+ <div style='text-align: center; font-weight: bold;'>
+    Built by Aayush Panchal
+</div>
     """,
     unsafe_allow_html=True
 )
